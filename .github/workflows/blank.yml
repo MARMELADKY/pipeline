@@ -48,6 +48,6 @@ deploy:
   - uses: actions/checkout@v4
   - name: Run a multi-line script 
   run:
-  echo ALL tests passed OK
-  echo The project has been deployed
+    echo All tests passed OK
+    echo The project has been deployed
   
